@@ -1,0 +1,13 @@
+<package android:name="com.jamman.horizonx" />
+<package android:name="com.sukisu.nova" />
+<package android:name="com.sukisu.nova.pr" />
+<package android:name="com.sukisu.ultra" />
+<package android:name="com.rifsxd.ksunext" />
+<intent>
+  <action android:name="android.intent.action.MAIN" />
+  <category android:name="android.intent.category.LAUNCHER" />
+</intent>
+<intent>
+  <action android:name="android.intent.action.MAIN" />
+  <category android:name="android.intent.category.INFO" />
+</intent>
